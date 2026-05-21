@@ -98,17 +98,17 @@ plt.axis('off')
 
 ### Display the input Image
 
-<img width="892" height="620" alt="image" src="https://github.com/user-attachments/assets/776a4c17-b9fe-4fb8-9c58-88c59ea53d61" />
+<img width="661" height="539" alt="image" src="https://github.com/user-attachments/assets/78db4546-205e-46a5-bcc4-3943547b1033" />
 
 
 ### Display the Eroded Image
 
-<img width="832" height="632" alt="image" src="https://github.com/user-attachments/assets/1553c7fb-50dc-40d7-917c-4dd16f139622" />
+<img width="820" height="516" alt="image" src="https://github.com/user-attachments/assets/1296ee3e-8784-4301-9813-7752ea0fdc12" />
 
 
 ### Display the Dilated Image
 
-<img width="918" height="626" alt="image" src="https://github.com/user-attachments/assets/fbb5b47e-bee7-40e0-bde1-953b07a5326e" />
+<img width="746" height="521" alt="image" src="https://github.com/user-attachments/assets/9778cde1-3e22-4616-a5de-f32d055d20e3" />
 
 
 ## Result
